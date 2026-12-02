@@ -1,0 +1,251 @@
+Lesson 3: Reshaping and Joining Arrays
+Q1. What is reshaping in NumPy? Explain with an example.
+
+Q2. Consider this array:
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+
+
+What will be the output of arr.reshape(2, 3)?
+
+Q3. Can we reshape an array containing 12 elements into 5 rows and 2 columns? Why?
+
+Q4. What does -1 represent in the reshape function? Explain with an example.
+
+Q5. What is the difference between flatten() and ravel()?
+
+Q6. What is concatenation in NumPy?
+
+Q7. What is the difference between np.vstack() and np.hstack()?
+
+Q8. Consider these arrays:
+a = np.array([[1, 2], [3, 4]])b = np.array([[5, 6], [7, 8]])
+
+
+
+What will be the output of:
+np.concatenate((a, b), axis=0)
+
+
+
+Q9. What will be the output of:
+np.concatenate((a, b), axis=1)
+
+
+
+Q10. Suppose you have two separate arrays containing house sizes and bedroom counts. How would you combine them into one 2D feature array?
+
+Lesson 4: Mathematical Operations
+Q1. What is an element-wise operation in NumPy? Explain with an example.
+
+Q2. Consider:
+a = np.array([10, 20, 30])b = np.array([2, 4, 5])
+
+
+
+Find the output of:
+a + ba - ba * ba / b
+
+
+
+Q3. What is the output of the following?
+arr = np.array([2, 3, 4])print(arr ** 2)
+
+
+
+Q4. What is the difference between multiplying a NumPy array by a scalar and multiplying two NumPy arrays?
+
+Q5. What is the difference between element-wise multiplication (*) and matrix multiplication (@)?
+
+Q6. What is the purpose of np.sqrt(), np.square() and np.abs()?
+
+Q7. What will be the output?
+arr = np.array([10, 20, 30, 40])print(arr > 25)
+
+
+
+Q8. What is a Boolean array? Where can it be useful?
+
+Q9. Suppose actual house prices are [50, 60, 70] and predicted prices are [45, 65, 70]. Calculate the prediction errors and squared errors.
+
+Q10. What is Mean Squared Error (MSE), and why is it used in Machine Learning?
+
+Lesson 5: Broadcasting
+Q1. What is broadcasting in NumPy? Explain in simple terms.
+
+Q2. What happens when we add a scalar to a NumPy array?
+arr = np.array([10, 20, 30])print(arr + 5)
+
+
+
+Q3. What will be the output?
+a = np.array([    [10, 20, 30],    [40, 50, 60]])b = np.array([1, 2, 3])print(a + b)
+
+
+
+Q4. Explain why the previous operation works.
+
+Q5. Will this operation work? Explain why or why not.
+a = np.array([    [10, 20, 30],    [40, 50, 60]])b = np.array([1, 2])print(a + b)
+
+
+
+Q6. What are the rules NumPy follows to determine whether two arrays can be broadcast together?
+
+Q7. Can arrays with shapes (3, 4) and (4,) be broadcast together? Explain.
+
+Q8. Can arrays with shapes (3, 4) and (3, 1) be broadcast together? Explain.
+
+Q9. What is the difference between broadcasting and reshaping?
+
+Q10. Imagine you have marks of five students in three subjects and want to add bonus marks of [2, 3, 5] to the respective subjects. How would broadcasting help?
+
+Lesson 6: Aggregation and Statistical Functions
+Q1. What is aggregation in NumPy? Give examples of aggregation functions.
+
+Q2. What is the difference between np.sum(), np.mean() and np.median()?
+
+Q3. Consider:
+marks = np.array([60, 70, 80, 90, 100])
+
+
+
+Calculate the output of:
+np.sum(marks)np.mean(marks)np.max(marks)np.min(marks)
+
+
+
+Q4. What is standard deviation? What does it tell us about a dataset?
+
+Q5. What is the difference between low and high standard deviation?
+
+Q6. What is variance? How is it related to standard deviation?
+
+Q7. Consider:
+marks = np.array([    [80, 70, 90],    [60, 85, 75],    [90, 95, 85]])
+
+
+
+What will be the output of:
+np.mean(marks, axis=0)
+
+
+
+Explain why.
+
+Q8. What will be the output of:
+np.mean(marks, axis=1)
+
+
+
+What is the difference between this and the previous question?
+
+Q9. What are np.argmax() and np.argmin() used for?
+
+Q10. What is the difference between np.cumsum() and np.sum()?
+
+Lesson 7: Random Numbers in NumPy
+Q1. Why do we generate random numbers in NumPy? Give two Machine Learning applications.
+
+Q2. What does np.random.rand() generate?
+
+Q3. What is the difference between np.random.randint() and np.random.uniform()?
+
+Q4. Consider:
+np.random.randint(1, 10, size=5)
+
+
+
+Can the output contain 1? Can it contain 10? Explain.
+
+Q5. What is the purpose of np.random.seed()?
+
+Q6. What is reproducibility, and why is it important in Machine Learning experiments?
+
+Q7. What is the purpose of np.random.choice()? Explain with an example.
+
+Q8. What is the difference between sampling with replacement and sampling without replacement?
+
+Q9. What does np.random.shuffle() do? Does it return a new shuffled array or modify the original array?
+
+Q10. What is the difference between the older np.random functions and the newer approach using np.random.default_rng()?
+
+Lesson 8: Filtering and Boolean Indexing
+Q1. What is filtering in NumPy? Why do we use it?
+
+Q2. Consider:
+marks = np.array([35, 45, 60, 75, 90])
+
+
+
+What will be the output of:
+marks[marks > 60]
+
+
+
+Explain how it works.
+
+Q3. What is Boolean indexing?
+
+Q4. What is the difference between indexing, slicing and filtering?
+
+Q5. What is the difference between & and | when filtering NumPy arrays?
+
+Q6. Consider:
+numbers = np.array([10, 20, 30, 40, 50])
+
+
+
+What will be the output of:
+numbers[(numbers > 20) & (numbers < 50)]
+
+
+
+Q7. Why do we use parentheses around individual conditions when combining Boolean conditions?
+
+Q8. Consider:
+marks = np.array([30, 45, 60, 75, 90])marks[marks < 50] = 50
+
+
+
+What will be the final array?
+
+Q9. What is the purpose of np.where()? Explain with an example.
+
+Q10. What is the difference between Boolean indexing and np.where()?
+
+Lesson 9: NumPy for Machine Learning
+Q1. In Machine Learning, what do X and y represent? Explain using a house-price prediction example.
+
+Q2. What is the difference between input features and target values?
+
+Q3. Consider:
+X = np.array([    [100, 2, 5],    [200, 3, 6],    [300, 4, 7]])
+
+
+
+What will be the output of:
+X.shape
+
+
+
+What does this shape represent?
+
+Q4. What does the following code do?
+X_selected = X[:, 0:2]
+
+
+
+Explain each part of the slicing operation.
+
+Q5. Why do we split a dataset into training and testing sets?
+
+Q6. What is feature scaling? Why is it important for algorithms such as KNN and SVM?
+
+Q7. What is standardization? Explain the meaning of mean and standard deviation in its formula.
+
+Q8. Why should we calculate the mean and standard deviation using only the training data when standardizing features?
+
+Q9. What is the difference between * and @ in NumPy? Explain how matrix multiplication can be used in an ML prediction formula.
+
+Q10. Imagine an ML model predicts house prices. Explain how NumPy can help us calculate prediction errors, squared errors and MSE.
